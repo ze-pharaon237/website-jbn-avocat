@@ -1,0 +1,42 @@
+{
+  "_aide": "Informations générales du cabinet. Modifiez uniquement le texte entre guillemets à droite des deux-points. Laissez \"\" (vide) pour masquer une information. Un texte entre crochets [ ] est affiché surligné : il reste à compléter. Voir README.md.",
+
+  "nom_cabinet": "JBN CONSEILS",
+  "avocat": "Maître Jean-Bosco NGANHOU",
+  "accroche": "Maître Jean-Bosco NGANHOU · Avocat",
+  "activite": "Avocat en droit fiscal et droit des affaires",
+  "barreau": "Barreau de Toulouse",
+
+  "adresse": "21, boulevard André Netwiller",
+  "code_postal": "31200",
+  "ville": "Toulouse",
+  "pays": "France",
+
+  "telephone": "05 61 12 09 10",
+  "email": "[Courriel professionnel]",
+  "email_formulaire": "",
+  "rendez_vous": "Rendez-vous au cabinet ou en visioconférence.",
+
+  "langues": "français, anglais",
+  "domaines": "Droit fiscal · Droit des affaires",
+  "linkedin": "",
+
+
+  "informations_legales": {
+    "derniere_mise_a_jour": "[date]",
+    "mode_exercice": "[exercice individuel / société d’exercice libéral — forme et capital]",
+    "siret": "[ ]",
+    "tva_intracommunautaire": "[ ]",
+    "adresse_ordre": "[adresse de l’Ordre]",
+    "assureur": "[assureur]",
+    "assureur_adresse": "[adresse]",
+    "couverture_geographique": "[France / monde entier hors États-Unis et Canada — à préciser selon le contrat]",
+    "hebergeur": "[nom de l’hébergeur]",
+    "hebergeur_adresse": "[adresse]",
+    "hebergeur_telephone": "[téléphone]",
+    "mediateur": "[coordonnées et site internet, à reprendre sur le site du CNB]",
+    "duree_conservation": "[à préciser pour chaque catégorie de données]",
+    "cookies": "[uniquement des cookies techniques nécessaires à son fonctionnement / des cookies de mesure d’audience]",
+    "credit_ndop": "[crédit photographique / origine du tissu]"
+  }
+}

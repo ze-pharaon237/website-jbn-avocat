@@ -1,0 +1,27 @@
+{
+  "_aide": "Publications affichées sur l'accueil. « lien » est facultatif : laissez \"\" si la publication n'est pas en ligne. « lien_toutes_publications » : page ou adresse listant toutes les publications (laissez \"\" pour masquer le lien). « complement » : petite ligne affichée sous les publications.",
+
+  "lien_toutes_publications": "",
+  "complement": "Conférence : « Le risque fiscal » (2023).",
+
+  "publications": [
+    {
+      "rubrique": "Revue de droit fiscal · Oct. 2025",
+      "titre": "La commercialité fiscale de l’activité de location meublée",
+      "reference": "Revue de droit fiscal, n° 43, étude 315",
+      "lien": ""
+    },
+    {
+      "rubrique": "Revue de droit fiscal · Févr. 2025",
+      "titre": "La qualification de l’activité économique en matière de TVA",
+      "reference": "Revue de droit fiscal, n° 6, étude 29",
+      "lien": ""
+    },
+    {
+      "rubrique": "Ouvrage",
+      "titre": "L’encadrement fiscal des restructurations de sociétés : entre abus de droit et optimisation fiscale",
+      "reference": "Étude à la lumière des droits français et de l’Union européenne — Éditions universitaires européennes, [année] — ISBN 978-620-3-44693-7",
+      "lien": ""
+    }
+  ]
+}

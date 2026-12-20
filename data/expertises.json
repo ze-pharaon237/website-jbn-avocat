@@ -1,0 +1,50 @@
+{
+  "_aide": "Liste des expertises, dans l'ordre d'affichage. La numérotation (01, 02…) est automatique. Pour ajouter une expertise, copiez un bloc { … } entier, collez-le à la suite et séparez les blocs par une virgule.",
+
+  "expertises": [
+    {
+      "titre": "Fiscalité des entreprises",
+      "description": "Impôt sur les sociétés, BIC et BNC, détermination du résultat imposable, acte anormal de gestion, intégration fiscale, holdings animatrices."
+    },
+    {
+      "titre": "TVA",
+      "description": "Champ d’application, qualification de l’activité économique, droit à déduction, territorialité, TVA immobilière."
+    },
+    {
+      "titre": "Contrôle fiscal & contentieux fiscal",
+      "description": "Vérification de comptabilité, réponse à proposition de rectification, garanties du contribuable, réclamation et recours devant le juge de l’impôt."
+    },
+    {
+      "titre": "Abus de droit fiscal",
+      "description": "Sécurisation des montages et défense en cas de procédure d’abus de droit (articles L. 64 et L. 64 A du LPF), pénalités et sanctions fiscales."
+    },
+    {
+      "titre": "Restructurations de sociétés",
+      "description": "Fusions, apports partiels d’actif, scissions, apports de titres : régimes de faveur et sécurisation fiscale des opérations."
+    },
+    {
+      "titre": "Transmission d’entreprise",
+      "description": "Cession ou transmission familiale, pacte Dutreil, holding de reprise, fiscalité de la plus-value du dirigeant."
+    },
+    {
+      "titre": "Fiscalité patrimoniale & immobilière",
+      "description": "IFI, droits d’enregistrement, plus-values immobilières, société civile immobilière (SCI), location meublée (LMNP, LMP)."
+    },
+    {
+      "titre": "Droit des sociétés & contrats",
+      "description": "Création de société et choix du statut (SAS, SARL, SCI, holding), statuts, pactes d’associés, contrats commerciaux."
+    },
+    {
+      "titre": "Contentieux des affaires",
+      "description": "Litiges entre associés, rupture de relations commerciales, responsabilité des dirigeants, recouvrement de créances."
+    },
+    {
+      "titre": "Associations & organismes sans but lucratif",
+      "description": "Fiscalité des associations, appréciation de la lucrativité, sectorisation, mécénat et reçus fiscaux."
+    },
+    {
+      "titre": "Afrique francophone",
+      "description": "Accompagnement des investissements en zone OHADA."
+    }
+  ]
+}

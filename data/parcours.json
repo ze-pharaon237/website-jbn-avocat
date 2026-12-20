@@ -1,0 +1,26 @@
+{
+  "_aide": "Étapes du parcours, de la plus récente à la plus ancienne. Pour ajouter une étape, copiez un bloc { … } entier et séparez les blocs par une virgule.",
+
+  "parcours": [
+    {
+      "periode": "Aujourd’hui",
+      "titre": "Avocat au Barreau de Toulouse",
+      "description": "Conseil et contentieux en droit fiscal et en droit des affaires, 21 boulevard André Netwiller, Toulouse."
+    },
+    {
+      "periode": "2020 – 2025",
+      "titre": "Enseignant en droit fiscal et droit des affaires",
+      "description": "Université de Perpignan Via Domitia et IUT de Narbonne : droit fiscal approfondi, fiscalité des sociétés immobilières, contrôle et contentieux fiscal, TVA."
+    },
+    {
+      "periode": "2016 – 2022",
+      "titre": "Doctorat en droit privé, spécialité droit fiscal",
+      "description": "Thèse sur l’abus de droit en matière de restructuration de sociétés, soutenue en 2022."
+    },
+    {
+      "periode": "2017 – 2020",
+      "titre": "Pratique en cabinet d’avocats",
+      "description": "Rédaction d’actes, préparation des dossiers et suivi de la clientèle."
+    }
+  ]
+}

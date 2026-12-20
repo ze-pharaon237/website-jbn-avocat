@@ -1,0 +1,30 @@
+{
+  "_aide": "Questions fréquentes, dans l'ordre d'affichage. Pour ajouter une question, copiez un bloc { … } entier et séparez les blocs par une virgule.",
+
+  "questions": [
+    {
+      "question": "Quand faire appel à un avocat fiscaliste ?",
+      "reponse": "Dès la préparation d’une opération importante (création, restructuration, cession ou transmission d’entreprise) et dès la réception d’un avis de vérification ou d’une proposition de rectification. Plus l’avocat intervient tôt, plus les options sont nombreuses."
+    },
+    {
+      "question": "Comment se défendre lors d’un contrôle fiscal ?",
+      "reponse": "L’avocat fiscaliste vous assiste pendant la vérification, analyse la proposition de rectification, rédige vos observations dans les délais et, si nécessaire, conduit la réclamation puis le recours devant le juge de l’impôt."
+    },
+    {
+      "question": "Qu’est-ce que l’abus de droit fiscal ?",
+      "reponse": "L’administration peut écarter un acte fictif ou un montage dont le but est fiscal. La procédure est encadrée par le livre des procédures fiscales et ouvre au contribuable des garanties spécifiques, qu’un avocat fiscaliste doit faire valoir."
+    },
+    {
+      "question": "Comment préparer la transmission de son entreprise ?",
+      "reponse": "La préparation porte sur la valorisation, la structure de l’opération, la fiscalité de la plus-value et, en cas de transmission familiale, le pacte Dutreil. Une anticipation de plusieurs mois est recommandée."
+    },
+    {
+      "question": "La location meublée est-elle une activité commerciale ?",
+      "reponse": "Sur le plan fiscal, les revenus de la location meublée relèvent des bénéfices industriels et commerciaux, avec des conséquences sur le régime applicable (LMNP ou LMP) et sur la détention en SCI. Une analyse au cas par cas est indispensable."
+    },
+    {
+      "question": "Combien coûte un avocat fiscaliste à Toulouse ?",
+      "reponse": "Les honoraires sont fixés dans une convention d’honoraires écrite, signée avant l’intervention : au temps passé, au forfait, avec le cas échéant un honoraire complémentaire de résultat. Un premier échange permet d’établir un devis."
+    }
+  ]
+}
